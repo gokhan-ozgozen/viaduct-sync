@@ -1,0 +1,1 @@
+Contents-only PAT closure test fixture, 2026-12-02.
